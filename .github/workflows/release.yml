@@ -39,8 +39,7 @@ jobs:
           submodules: recursive
           fetch-depth: 0
 
-      - name: Set up Xcode Version
-        run: sudo xcode-select -s /Applications/Xcode_15.4.app
+      
 
       - name: Setup JDK 8 (Zulu)
         uses: actions/setup-java@v5
