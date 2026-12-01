@@ -28,7 +28,7 @@ jobs:
           - platform: 2
             platform_name: ios
 
-    runs-on: macos-14
+    runs-on: macos-latest
     timeout-minutes: 60
     steps:
       - name: Checkout release source
